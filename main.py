@@ -14,9 +14,10 @@ config.maxlag = 5
 config.user_agent_format = "AICleanupHelperBot/1.0 (https://en.wikipedia.org/wiki/User:DVRTed) {pwb} {http_backend}"
 
 BATCH_SIZE = 50  # todo: change this after bot flag
-REQUEST_BATCH_PAGE_INFO_PAUSE = 2
 MAX_CATEGORY_FILTER = 50  # todo: change this after bot flag
-CYCLE_PAUSE = 1 * 60
+# all of these are in seconds
+REQUEST_BATCH_PAGE_INFO_PAUSE = 2
+CYCLE_PAUSE = 20 * 60
 ARTICLE_RECHECK_AFTER = 6 * 3600
 
 
