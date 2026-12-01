@@ -1,0 +1,9 @@
+.vscode/
+apicache/
+__pycache__/
+.venv/
+
+user-config.py
+user-password.py
+throttle.ctrl
+*.lwp
